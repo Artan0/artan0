@@ -1,6 +1,11 @@
 <!-- Animated Wave Header -->
+<!-- Reliable Hero Typing Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:78350F,100:F59E0B&height=180&section=header&text=Artan&fontSize=55&fontColor=FDE68A&fontAlignY=38&desc=Full-Stack%20Product%20Engineer%20%E2%80%A2%20AI%20%26%20SaaS%20Architect&descSize=16&descAlignY=60&descColor=FCD34D&animation=fadeIn" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=38&duration=1&pause=999999&color=FDE68A&center=true&vCenter=true&width=840&height=65&lines=Artan" alt="Artan" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1&pause=999999&color=F59E0B&center=true&vCenter=true&width=840&height=35&lines=Full-Stack+Product+Engineer+%E2%80%A2+AI+%26+SaaS+Architect" alt="Role" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=2800&pause=900&color=FCD34D&center=true&vCenter=true&width=840&height=35&lines=Building+end-to-end+SaaS+products%2C+dashboards+%26+scalable+APIs.;Engineering+AI-integrated+workflows+%26+custom+automation+pipelines.;Shipping+cross-platform+mobile+apps%2C+custom+Android+builds+%26+3D+games." alt="Tagline" />
 </div>
 
 <!-- Typing Subtitle -->
