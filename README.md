@@ -8,10 +8,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=2800&pause=900&color=FCD34D&center=true&vCenter=true&width=840&height=35&lines=Building+end-to-end+SaaS+products%2C+dashboards+%26+scalable+APIs.;Engineering+AI-integrated+workflows+%26+custom+automation+pipelines.;Shipping+cross-platform+mobile+apps%2C+custom+Android+builds+%26+3D+games." alt="Tagline" />
 </div>
 
-<!-- Typing Subtitle -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FBBF24&center=true&vCenter=true&width=840&height=40&lines=Building+end-to-end+SaaS+products%2C+dashboards+%26+scalable+APIs.;Engineering+AI-integrated+workflows+%26+custom+automation+pipelines.;Shipping+cross-platform+mobile+apps%2C+custom+Android+builds+%26+3D+games." alt="Typing SVG" />
-</div>
+
 
 <!-- Status & Views -->
 <div align="center">
